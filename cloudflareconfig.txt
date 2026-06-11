@@ -1,0 +1,15 @@
+planethoster mettre les bon ns server de cloudflare
+
+
+cloudflare 
+worker linker a GitHub
+
+domain add domain, connect a domain, enter name and clikc ok 
+remove type A entries(julielepine.com, www.julkielepine.com etc)
+
+go to workers and pages 
+click sur le projet
+click on domain
+add www.julielepine.com et julielepine.com
+
+should be ok 

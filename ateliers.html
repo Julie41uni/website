@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ateliers — Julie Coach de Vie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div id="site-header-placeholder"></div>
+
+<main>
+
+  <!-- HERO -->
+  <section class="atel-hero">
+    <p class="atel-tag">Ateliers &amp; et Événements</p>
+    <h1 class="atel-title">Des moments <em>qui restent.</em></h1>
+    <p class="atel-intro">Ateliers thématiques, activités de groupe — voici quelques instants capturés avec Connexion Grandi-Ose.</p>
+  </section>
+
+  <!-- MOSAÏQUE -->
+  <section class="atel-gallery">
+
+    <!-- RANGÉE 1 : 1 grande + 2 petites -->
+    <div class="atel-row atel-row--1g2p">
+
+      <figure class="atel-item atel-item--large">
+        <div class="atel-img-wrap" data-lightbox data-caption="Week-end Grandi-Ose">
+          <img src="./images/at1.jpg" alt="Week-end Grandi-Ose">
+        </div>
+        <figcaption class="atel-caption">Week-end Grandi-Ose</figcaption>
+      </figure>
+
+      <div class="atel-col">
+        <figure class="atel-item">
+          <div class="atel-img-wrap" data-lightbox data-caption="Vision Board">
+            <img src="./images/at2.jpg" alt="Vision board">
+          </div>
+          <figcaption class="atel-caption">Vision Board</figcaption>
+        </figure>
+
+        <figure class="atel-item">
+          <div class="atel-img-wrap" data-lightbox data-caption="Atelier Je Me Choisis">
+            <img src="./images/at3.jpg" alt="Atelier Je Me Choisis">
+          </div>
+          <figcaption class="atel-caption">Atelier Je Me Choisis</figcaption>
+        </figure>
+      </div>
+
+    </div>
+
+    <!-- RANGÉE 2 : 3 égales -->
+    <div class="atel-row atel-row--3eq">
+
+      <figure class="atel-item">
+        <div class="atel-img-wrap" data-lightbox data-caption="Bilan Et Intentions">
+          <img src="./images/at4.jpg" alt="Bilan Et Intentions">
+        </div>
+        <figcaption class="atel-caption">Bilan Et Intentions</figcaption>
+      </figure>
+
+      <figure class="atel-item">
+        <div class="atel-img-wrap" data-lightbox data-caption="Mandalas Et Connexions">
+          <img src="./images/at5.jpg" alt="Mandalas Et Connexions">
+        </div>
+        <figcaption class="atel-caption">Mandalas Et Connexions</figcaption>
+      </figure>
+
+      <figure class="atel-item">
+        <div class="atel-img-wrap" data-lightbox data-caption="Marche Meditative Et Connexions En Nature">
+          <img src="./images/at6.jpg" alt="Marche Meditative Et Connexions En Nature">
+        </div>
+        <figcaption class="atel-caption">Marche Meditative Et Connexions En Nature</figcaption>
+      </figure>
+
+    </div>
+
+    <!-- RANGÉE 3 : 2 petites + 1 grande -->
+    <div class="atel-row atel-row--2p1g">
+
+      <div class="atel-col">
+        <figure class="atel-item">
+          <div class="atel-img-wrap" data-lightbox data-caption="Soirée Patin À Roulettes">
+            <img src="./images/at7.jpg" alt="Soirée Patin À Roulettes">
+          </div>
+          <figcaption class="atel-caption">Soirée Patin À Roulettes</figcaption>
+        </figure>
+
+        <figure class="atel-item">
+          <div class="atel-img-wrap" data-lightbox data-caption="Soirée Cercle De Femmes">
+            <img src="./images/at8.jpg" alt="Soirée Cercle De Femmes">
+          </div>
+          <figcaption class="atel-caption">Soirée Cercle De Femmes</figcaption>
+        </figure>
+      </div>
+
+      <figure class="atel-item atel-item--large">
+        <div class="atel-img-wrap" data-lightbox data-caption="Atelier De Cuisine Variée">
+          <img src="./images/at9.jpg" alt="Atelier De Cuisine Variée">
+        </div>
+        <figcaption class="atel-caption">Atelier De Cuisine Variée</figcaption>
+      </figure>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <h2><em>Envie de vivre ces moments avec nous&nbsp;?</em></h2>
+    <a href="communaute.html" class="btn-primary">Rejoindre la communauté</a>
+  </section>
+
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse de photos">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Fermer">&#x2715;</button>
+  <button class="lightbox-prev" id="lightbox-prev" aria-label="Photo précédente">&#8592;</button>
+  <button class="lightbox-next" id="lightbox-next" aria-label="Photo suivante">&#8594;</button>
+  <div class="lightbox-inner">
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+</div>
+
+<div id="site-footer-placeholder"></div>
+
+<script src="scripts.js"></script>
+<script src="lightbox.js"></script>
+</body>
+</html>
