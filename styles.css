@@ -1064,15 +1064,43 @@ a { text-decoration: none; color: inherit; }
 .atel-intro {
   font-size: 0.95rem;
   color: var(--text-muted);
-  max-width: 520px;
+  max-width: 800px;
   margin: 0 auto;
   line-height: 1.75;
 }
+  .after-intro-section {
+    background: var(--cream);
+    padding: 5rem 2rem 2rem;
+  }
+  .after-intro {
+    max-width: 860px;
+    margin: 0 auto 4rem;
+    padding: 0 1.5rem;
+    text-align: center;
+  }
+  
+  .after-intro h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    font-weight: 400;
+    color: var(--text-dark);
+    margin: 0 auto 1.2rem;
+    max-width: 760px;
+    text-align: center;
+  }
+  
+  .after-intro p {
+    font-size: 0.95rem;
+    color: var(--text-mid);
+    line-height: 1.8;
+    max-width: 720px;
+    margin: 0 auto;
+  }
 
 /* Galerie mosaïque */
 .atel-gallery {
   background: var(--cream);
-  padding: 3rem 2rem 4rem;
+  padding: 2rem 2rem 4rem;
   display: flex;
   flex-direction: column;
   gap: 1rem;
