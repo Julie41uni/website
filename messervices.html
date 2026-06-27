@@ -107,20 +107,42 @@
     color: rgba(255, 255, 255, 0.4);
     font-family: var(--font-serif);
   }
-.service-button {
+  .btn-services {
     display: block;
-    margin: 1rem auto 0;
-    padding: 0.6rem 1.2rem;
+    margin: 1.5rem auto 0;
+    padding: 0.75rem 1.4rem;
+    width: fit-content;
     background-color: var(--terracotta);
     color: #fff;
     text-decoration: none;
-    border-radius: 6px;
-    font-size: 0.9rem;
-    transition: background-color 0.3s;
-}
+    border-radius: 8px;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  .btn-services:hover {
+    background-color: var(--terra-dark);
+    transform: translateY(-1px);
+  }
+  .service-gains {
+    margin-bottom: 2rem;
+    text-align: left;
+  }
+  .service-gains .btn-services {
+    display: block;
+    margin: 1.5rem auto 0;
+  }
   /* Service Card Content */
   .service-detail-content {
     padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .service-gains {
+    margin-top: auto;
+    margin-bottom: 2rem;
+    text-align: left;
   }
   
   .service-number {
@@ -313,7 +335,7 @@
             <li>Actions concrètes pour avancer dès maintenant</li>
           </ul>
           <br>
-          <a href="contact.html" class="btn-primary">Je suis prête</a>
+          <a href="contact.html" class="btn-services">Je suis prête</a>
         </div>
         
 
@@ -350,7 +372,7 @@
             <li>Confiance et équilibre retrouvés</li>
           </ul>
           <br>
-          <a href="contact.html" class="btn-primary">Je suis prête</a>
+          <a href="contact.html" class="btn-services">Je suis prête</a>
         </div>
         
 
@@ -386,7 +408,7 @@
             <li>Connexion et sentiment d'appartenance</li>
           </ul>
           <br>
-          <a href="ateliers.html" class="btn-primary">Je suis prête</a>
+          <a href="ateliers.html" class="btn-services">Je suis prête</a>
         </div>
         
 
