@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Réserver un rendez-vous — Julie — Coach de Vie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .reservationhero {
+    margin-top: 72px;
+    background: linear-gradient(135deg, #f5ede2 0%, #eeddd0 100%);
+    padding: 5rem 2rem 3rem;
+    text-align: center;
+  }
+  .reservationhero h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+  }
+  .reservationhero p {
+    font-size: 1rem;
+    color: var(--text-mid);
+    line-height: 1.8;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  .reservationembed {
+    background: var(--cream);
+    padding: 3rem 2rem 4rem;
+  }
+  .reservationwrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .reservationframe {
+    width: 100%;
+    min-height: 850px;
+    border: 1px solid var(--beige-mid);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .reservationfallback {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    text-align: center;
+  }
+  .reservationfallback a {
+    color: var(--terracotta);
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div id="site-header-placeholder"></div>
+
+<main>
+  <section class="reservationhero">
+    <h1>Réserver un rendez-vous</h1>
+    <p>Prends rendez-vous dès maintenant pour un appel découverte gratuit de 20 minutes.  Cet appel est sans engagement et te permettra d'obtenir plus de clarté sur les prochaines étapes qui te conviennent le mieux.</p>
+  </section>
+
+  <section class="reservationembed">
+    <div class="reservationwrapper">
+      <iframe class="reservationframe" src="https://calendly.com/julielepine/appel_decouverte?embed_domain=localhost&embed_type=Inline" title="Calendly - Sélectionnez la date et l'heure" loading="lazy"></iframe>
+      <p class="reservationfallback">Si l'aperçu ne s'affiche pas, <a href="https://calendly.com/julielepine/appel_decouverte" target="_blank" rel="noopener noreferrer">ouvre Calendly dans un nouvel onglet</a>.</p>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer-placeholder"></div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
