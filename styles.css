@@ -722,6 +722,11 @@ a { text-decoration: none; color: inherit; }
   color: var(--text-dark);
 }
 
+.page-hero-title em {
+  font-style: italic;
+  color: var(--terracotta);
+}
+
 /* Section à propos complète */
 .full-about-section {
   background: var(--warm-white);
