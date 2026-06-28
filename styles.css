@@ -722,6 +722,11 @@ a { text-decoration: none; color: inherit; }
   color: var(--text-dark);
 }
 
+.page-hero-title em {
+  font-style: italic;
+  color: var(--terracotta);
+}
+
 /* Section à propos complète */
 .full-about-section {
   background: var(--warm-white);
@@ -1035,7 +1040,7 @@ a { text-decoration: none; color: inherit; }
 
 /* Hero */
 .atel-hero {
-  margin-top: 0;
+  margin-top: 72px;
   padding-top: calc(72px + 5rem);
   background: linear-gradient(135deg, #f5ede2 0%, #eeddd0 100%);
   padding: 5rem 2rem 4rem;
